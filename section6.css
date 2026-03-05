@@ -1,0 +1,51 @@
+#section6 {
+    padding: 3% 0px;
+}
+
+.section6-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3% 0px;
+}
+
+.section6-div-text h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 31px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section6-div-text h1 span {
+    color: rgba(253, 146, 34, 1);
+}
+.section6-div-text {
+   text-align: center;
+}
+
+.section6-div-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.section6-text p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section6-text {
+    padding: 3% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6-btn button {
+    background-color: rgba(253, 146, 34, 1);
+    border: 1px solid rgba(253, 146, 34, 1);
+    color: rgba(255, 255, 255, 1);
+    padding: 11px 34px;
+    font-size: 20px;
+    border-radius: 30px;
+}

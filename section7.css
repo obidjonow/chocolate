@@ -1,0 +1,120 @@
+#section7 {
+    padding: 3% 0px;
+}
+
+.section7-div h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 33px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section7-div {
+    text-align: center;
+}
+
+.section7-div h1 span {
+    color: rgba(253, 146, 34, 1);
+}
+
+.section7-main {
+    padding: 6% 0px;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section7-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 35px 0px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 385px;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    border-radius: 18px;
+}
+
+.section7-first h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section7-first p {
+    color: rgba(17, 17, 17, 0.7);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.section7-second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 35px 0px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 385px;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    border-radius: 18px;
+}
+
+.section7-second h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section7-second p {
+    color: rgba(17, 17, 17, 0.7);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.section7-three {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 35px 0px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 385px;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+    border-radius: 18px;
+}
+
+.section7-three h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section7-three p {
+    color: rgba(17, 17, 17, 0.7);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.section7-btn button {
+    border: 1px solid rgba(253, 146, 34, 1);
+    background-color: white;
+    border-radius: 30px;
+    color: rgba(17, 17, 17, 1);
+    padding: 15px 28px;
+    font-size: 25px;
+}
+
+.section7-btn {
+    text-align: center;
+}

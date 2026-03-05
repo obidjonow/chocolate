@@ -1,0 +1,127 @@
+#section3 {
+    padding: 6% 0px;
+}
+
+.section3-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section3-div {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.section3-div h1 {
+    font-size: 27px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(17, 17, 17, 1);
+    width: 560px;
+    text-align: center;
+    margin-left: 380px;
+}
+
+.section3-div h1 span {
+    color: rgba(253, 146, 34, 1);
+}
+
+.section3-div p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    color: rgba(17, 17, 17, 1);
+    width: 668px;
+    margin-left: 330px;
+    text-align: center;
+}
+
+.section3-div-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6% 0px;
+}
+
+.section3-first {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 1px solid rgba(253, 146, 34, 1);
+    background-color: rgba(253, 146, 34, 1);
+    width: 285px;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    border-radius: 18px;
+}
+
+.section3-first p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 17px;
+    padding-top: 30px;
+    margin-right: 75px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.section3-second {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 1px solid rgba(253, 146, 34, 1);
+    width: 285px;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    border-radius: 18px;
+}
+
+.section3-second p {
+    color: rgba(17, 17, 17, 1);
+    font-size: 18px;
+    padding-top: 30px;
+    margin-right: 125px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.section3-three {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 1px solid rgba(30, 24, 35, 1);
+    background-color: rgba(30, 24, 35, 1);
+    width: 285px;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    border-radius: 18px;
+}
+
+.section3-three p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 18px;
+    padding-top: 30px;
+    margin-right: 155px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.section3-four {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 35px 0px;
+    border: 1px solid rgba(253, 146, 34, 1);
+    width: 285px;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    border-radius: 18px;
+}
+
+.section3-four p {
+    padding-top: 30px;
+    margin-right: 20px;
+    color: rgba(17, 17, 17, 1);
+}

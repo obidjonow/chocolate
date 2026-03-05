@@ -1,0 +1,46 @@
+#section4 {
+    padding: 4% 0px;
+}
+
+.section4-text h1 {
+    color: rgba(17, 17, 17, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+.section4-text h1 span {
+    color: rgba(253, 146, 34, 1);
+}
+
+.section4-text {
+    text-align: center;
+}
+
+.section4-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5% 0px;
+}
+
+.section4-div-text h1 {
+    color: rgba(17, 17, 17, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 28px;
+    width: 550px;
+}
+
+.section4-div-text ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 20px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section4-div-text {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+}

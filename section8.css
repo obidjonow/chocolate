@@ -1,0 +1,43 @@
+#section8 {
+    width: 100%;
+}
+
+.section8-main-div {
+    width: 100%;
+    background-image: url(Subcribe.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 3% 0px;
+    height: 60vh;
+}
+
+.section8-div h1 {
+    color: rgba(255, 255, 255, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 36px;
+}
+
+.section8-div {
+    flex-direction: column;
+    display: flex;
+    gap: 44px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 120px;
+}
+
+.section8-div p {
+    color: rgba(255, 255, 255, 1);
+    font-size: 19px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.section8-btn button {
+    background-color: rgba(253, 146, 34, 1);
+    border: 1px solid rgba(253, 146, 34, 1);
+    color: rgba(255, 255, 255, 1);
+    padding: 11px 34px;
+    font-size: 20px;
+    border-radius: 30px;
+}

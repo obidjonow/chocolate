@@ -1,0 +1,156 @@
+#section5 {
+    padding: 2% 0px;
+}
+
+.section5-text h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 28px;
+    color: #111111;
+}
+.section5-text h1 span {
+    color: rgba(253, 146, 34, 1);
+}
+
+.section5-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 4% 0px;
+}
+
+.section5-text {
+    text-align: center;
+}
+.section5-first {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 265px;
+    align-items: center;
+    justify-content: center;
+    height: 405px;
+    border-radius: 20px;
+}
+
+.section5-first p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section5-first small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(17, 17, 17, 0.7);
+}
+
+.section5-first-btn button {
+    color: rgba(17, 17, 17, 1);
+    background-color: rgba(17, 17, 17, 0.1);
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    padding: 8px 17px;
+    border-radius: 20px;
+}
+
+.section5-second {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 265px;
+    align-items: center;
+    justify-content: center;
+    height: 405px;
+    border-radius: 20px;
+}
+
+.section5-second p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section5-second small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: rgba(17, 17, 17, 0.7);
+}
+
+.section5-second-btn button {
+    color: rgba(17, 17, 17, 1);
+    background-color: rgba(17, 17, 17, 0.1);
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    padding: 8px 17px;
+    border-radius: 20px;
+}
+
+.section5-three {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 265px;
+    align-items: center;
+    justify-content: center;
+    height:405px;
+    border-radius: 20px;
+}
+
+.section5-three p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section5-three small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(17, 17, 17, 0.7);
+}
+
+.section5-three-btn button {
+    color: rgba(17, 17, 17, 1);
+    background-color: rgba(17, 17, 17, 0.1);
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    padding: 8px 17px;
+    border-radius: 20px;
+}
+
+.section5-four {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    background-color: rgba(255, 255, 255, 1);
+    width: 265px;
+    align-items: center;
+    justify-content: center;
+    height: 405px;
+    border-radius: 20px;
+}
+
+.section5-four p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    color: rgba(17, 17, 17, 1);
+}
+
+.section5-four small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    color: rgba(17, 17, 17, 0.7);
+}
+
+.section5-four-btn button {
+    color: rgba(17, 17, 17, 1);
+    background-color: rgba(17, 17, 17, 0.1);
+    border: 1px solid rgba(17, 17, 17, 0.1);
+    padding: 8px 17px;
+    border-radius: 20px;
+}

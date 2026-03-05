@@ -1,0 +1,52 @@
+#section1 {
+    width: 100%;
+    padding: 3% 0px;
+    height: 92vh;
+}
+.main{
+    border-radius: 20px;
+    background-image: url(./section1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3% 0px;
+}
+.section1-div-main {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding-top: 480px;
+    margin-left: 55px;
+}
+
+.section1-div-text h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 31px;
+    color: rgba(255, 255, 255, 1);
+    width: 556px;
+}
+
+.section1-btn button {
+    background-color: rgba(253, 146, 34, 1);
+    color: rgba(255, 255, 255, 1);
+    padding:9px 26px;
+    border: 1px solid rgba(253, 146, 34, 1);
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.section1-btn-2 button {
+    border: 1px solid rgba(255, 255, 255, 1);
+    background-color: rgba(17, 17, 17, 0);
+    color: rgba(255, 255, 255, 1);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.section1-div-btn {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
