@@ -1,5 +1,5 @@
 #section7 {
-    padding: 3% 0px;
+    padding: 7% 0px;
 }
 
 .section7-div h1 {
@@ -117,4 +117,10 @@
 
 .section7-btn {
     text-align: center;
+}
+
+.section7-btn button:hover {
+    background-color: rgba(253, 146, 34, 1);
+    color: white;
+    transition: all 0.4s;
 }

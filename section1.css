@@ -1,9 +1,10 @@
 #section1 {
     width: 100%;
-    padding: 3% 0px;
+    padding: 7% 0px;
     height: 92vh;
 }
-.main{
+
+.main {
     border-radius: 20px;
     background-image: url(./section1.png);
     background-repeat: no-repeat;
@@ -12,6 +13,7 @@
     margin: 0 auto;
     padding: 3% 0px;
 }
+
 .section1-div-main {
     display: flex;
     flex-direction: column;
@@ -30,10 +32,17 @@
 .section1-btn button {
     background-color: rgba(253, 146, 34, 1);
     color: rgba(255, 255, 255, 1);
-    padding:9px 26px;
+    padding: 9px 26px;
     border: 1px solid rgba(253, 146, 34, 1);
     border-radius: 30px;
     font-size: 16px;
+}
+
+.section1-btn button:hover {
+    border: 1px solid rgba(255, 255, 255, 1);
+    background-color: rgba(17, 17, 17, 0);
+    color: rgba(255, 255, 255, 1);
+    transition: all 0.3s;
 }
 
 .section1-btn-2 button {
@@ -43,6 +52,12 @@
     padding: 10px 24px;
     border-radius: 30px;
     font-size: 14px;
+}
+
+.section1-btn-2 button:hover {
+    background-color: rgba(253, 146, 34, 1);
+    border: 1px solid rgba(253, 146, 34, 1);
+    transition: all 0.3s;
 }
 
 .section1-div-btn {
