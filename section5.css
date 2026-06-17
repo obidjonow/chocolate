@@ -1,5 +1,5 @@
 #section5 {
-    padding: 2% 0px;
+    padding: 7% 0px;
 }
 
 .section5-text h1 {
@@ -54,6 +54,11 @@
     border: 1px solid rgba(17, 17, 17, 0.1);
     padding: 8px 17px;
     border-radius: 20px;
+}
+
+.section5-first-btn button:hover {
+    background-color: rgb(154, 154, 154);
+    transition: all 0.3s;
 }
 
 .section5-second {

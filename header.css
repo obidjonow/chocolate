@@ -39,6 +39,10 @@
     font-size: 18px;
 }
 
+.header1 nav a:hover {
+    color: rgb(162, 161, 161);
+}
+
 .header1 nav {
     display: flex;
     gap: 36px;

@@ -1,5 +1,5 @@
 #section6 {
-    padding: 3% 0px;
+    padding: 7% 0px;
 }
 
 .section6-main {
@@ -48,4 +48,10 @@
     padding: 11px 34px;
     font-size: 20px;
     border-radius: 30px;
+}
+
+.section6-btn button:hover {
+    background-color: white;
+    color: black;
+    transition: all 0.3s;
 }
